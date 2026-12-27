@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "id.dompetku.notifikasi",
+   "sha256_cert_fingerprints": [
+    "DC:3E:56:6D:66:03:EC:44:1E:7B:B6:DD:B7:74:95:14:01:A9:02:F4:21:78:FD:C1:24:E0:42:59:7A:AD:77:31"
+   ]
+  }
+ }
+]
